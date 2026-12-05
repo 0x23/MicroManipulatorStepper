@@ -53,6 +53,14 @@ Also the FreeCAD model was restructured and improved and now includes all pins a
     <img src="images/Hardware-v4.0.jpg" alt="Open Micro-Manipulator GUI" width="50%">
 </div>
 
+## Microscope Stand
+If you are aiming for an application that mounts the end effector on the top, a 3D printable stand is available, which carries both circuit boards in one compact form factor. <br>
+Further information can be found in the [stand documentation](construction/micro_manipulator_stand/README.md).
+
+<div style="display: flex;">
+    <img src="construction/micro_manipulator_stand/images/stand_turntable.gif" alt="Microscope stand" width="50%">
+</div>
+
 ## Open Micro-Manipulator GUI
 To make testing and using the Open-Micro Manipulator easy and convenient a python control program with a graphical user interface is provided here: [Open Micro-Manipulator GUI](https://github.com/0x23/OpenMicroManipulatorGUI).
 It has simple controls to move the device around, while also displaying a live camera feed (e.g. from a microscope camera). Additional features, include a simple g-code runner and realtime mouse control (e.g. for Biology applications).
