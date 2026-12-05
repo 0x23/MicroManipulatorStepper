@@ -82,3 +82,19 @@ Both the PCBs and the 3D-printed parts can be ordered from [JLCPCB](https://jlcp
 | RodGuide | 1 | | | [.stl](../../construction/v4_3dprinting_stl/tools/rod_length_setting_press/RodGuide.stl) | <img src="images/Press_RodGuide.png" alt="Rod Guide (Length Press)" width="180"> |
 | RodCollet | 2 | | | [.stl](../../construction/v4_3dprinting_stl/tools/rod_length_setting_press/RodCollet.stl) | <img src="images/Press_RodCollet.png" alt="Rod Collet" width="180"> |
 | CaliperClamp | 2 | | | [.stl](../../construction/v4_3dprinting_stl/tools/rod_length_setting_press/CaliperClamp.stl) | <img src="images/Press_CaliperClamp.png" alt="Caliper Clamp" width="180"> |
+
+# Optional - Microscope Stand
+
+## Mechanics
+
+| Name | Qty | Description | Comments | Suggested link | Image |
+|------|-----|-------------|----------|----------------|-------|
+| FHCS M3-20 | 4 | | Manipulator to stand | | |
+| SHCS M2.5-8 | 10 | | Control board (6) and encoder board (4), cut their own thread into the print | | |
+| Self adhesive rubber foot | 4 | Up to Ø12 mm | Optional | | |
+
+## 3D Printing
+
+| Name | Qty | Description | Comments | File | Image |
+| ---- | --- | ----------- | -------- | ---- | ----- |
+| Microscope Stand | 1 | Optional | 0.6 mm nozzle recommended, no supports | [.stl](../../construction/micro_manipulator_stand/stl/Stand.stl) | <img src="images/MicroscopeStand.png" alt="Microscope Stand" width="180"> |
